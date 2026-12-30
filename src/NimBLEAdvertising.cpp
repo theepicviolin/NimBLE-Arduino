@@ -140,6 +140,10 @@ void NimBLEAdvertising::setMaxInterval(uint16_t maxInterval) {
     m_advParams.itvl_max = maxInterval;
 } // setMaxInterval
 
+void NimBLEAdvertising::setHighDutyCycle(bool enabled) {
+    m_advParams.high_duty_cycle = enabled;
+} // setHighDutyCycle
+
 /**
  * @brief Enable scan response data.
  * @param [in] enable If true, scan response data will be available, false disabled, default = disabled.

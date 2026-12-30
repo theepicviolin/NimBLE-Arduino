@@ -63,6 +63,7 @@ class NimBLEAdvertising {
     void setAdvertisingInterval(uint16_t interval);
     void setMaxInterval(uint16_t maxInterval);
     void setMinInterval(uint16_t minInterval);
+    void setHighDutyCycle(bool enabled);
 
     bool                           setAdvertisementData(const NimBLEAdvertisementData& advertisementData);
     bool                           setScanResponseData(const NimBLEAdvertisementData& advertisementData);
